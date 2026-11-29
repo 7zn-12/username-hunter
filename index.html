@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10101b">
+<title>Username Hunter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<main class="shell">
+  <header class="top">
+    <div class="brand-mark">UH</div>
+    <div><p class="eyebrow">USERNAME TOOLS</p><h1>Username <span>Hunter</span></h1></div>
+    <div class="live-pill"><i></i> جاهز للعمل</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">اصنع اسمك القادم</p>
+      <h2>لقّط اليوزر<br><span>اللي يناسبك.</span></h2>
+      <p class="sub">ولّد اقتراحات أسماء مستخدمين لتيك توك وديسكورد، انسخها أو احفظ قائمتك بضغطة واحدة.</p>
+    </div>
+    <div class="hero-orb"><div class="orb-inner">＠</div></div>
+  </section>
+
+  <section class="panel controls">
+    <div class="section-heading"><div><p class="eyebrow">CONTROL CENTER</p><h3>إعدادات الصيد</h3></div><span class="step">01 / 03</span></div>
+    <div class="fields">
+      <label>المنصة
+        <select id="platform">
+          <option value="tiktok">TikTok</option>
+          <option value="discord">Discord</option>
+        </select>
+      </label>
+      <label>طول اليوزر
+        <select id="length">
+          <option>3</option><option selected>4</option><option>5</option><option>6</option>
+          <option>7</option><option>8</option><option>9</option><option>10</option>
+        </select>
+      </label>
+      <label>عدد الاقتراحات
+        <select id="count">
+          <option>10</option><option selected>25</option><option>50</option><option>100</option>
+        </select>
+      </label>
+    </div>
+    <div class="toggles">
+      <label class="check"><input id="digits" type="checkbox" checked><span></span> أرقام</label>
+      <label class="check"><input id="underscore" type="checkbox"><span></span> شرطة سفلية _</label>
+      <label class="check" id="dot-option"><input id="dot" type="checkbox"><span></span> نقطة .</label>
+    </div>
+    <button class="primary" id="generate"><span>✦</span> ولّد اليوزرات</button>
+  </section>
+
+  <section class="panel results">
+    <div class="section-heading">
+      <div><p class="eyebrow">YOUR CATCH</p><h3>النتائج <span id="result-count">0</span></h3></div>
+      <div class="result-actions">
+        <button class="small-btn" id="copy-all">نسخ الكل</button>
+        <button class="small-btn" id="save">حفظ TXT</button>
+      </div>
+    </div>
+    <div class="notice"><b>تنبيه:</b> النتائج اقتراحات مولّدة وليست فحصاً للتوفر. لا يمكن اعتبار الاسم متاحاً إلا بعد التحقق منه داخل تيك توك أو ديسكورد.</div>
+    <div id="empty" class="empty"><div class="empty-icon">⌁</div><b>ما فيه نتائج للحين</b><span>اضغط «ولّد اليوزرات» وابدأ الصيد.</span></div>
+    <div id="list" class="list" aria-live="polite"></div>
+  </section>
+  <footer><span>USERNAME HUNTER</span><span>صُنع للصيادين بعناية ✦</span></footer>
+</main>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
